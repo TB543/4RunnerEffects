@@ -28,7 +28,7 @@ class Knob:
         """
 
         # sets fields
-        self._id = str(uuid4())
+        self._id = str(uuid4()) + "knob"
         self.canvas = canvas
         self.r = r
         self._callback = callback
