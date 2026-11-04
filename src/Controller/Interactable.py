@@ -98,8 +98,8 @@ class Interactable:
         # select functionality for custom drawn canvas elements
         else:
             x1, y1, x2, y2 = Interactable.CANVAS.bbox(self.reference)
-            x = (x1 + x2) // 2
-            y = (y1 + y2) // 2
+            x = (x1 + x2) // 2 if self.reference == "scrollbar" else x1
+            y = (y1 + y2) // 2 if self.reference == "scrollbar" else y1
             Interactable.CANVAS.event_generate("<ButtonRelease-1>" if self.focused_pos else "<Button-1>", x=x, y=y)
             if self.select_hold_focus:
                 self.focused_pos = {} if self.focused_pos else {"x": x if self.reference == "scrollbar" else x1, "y": y if self.reference == "scrollbar" else y1}
