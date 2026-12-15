@@ -1,5 +1,5 @@
 {
-    "What Once Was": [
+    "Her's": [
         {
             "name": "HighpassFilter",
             "cutoff_frequency_hz": 80.0
@@ -23,6 +23,32 @@
             "name": "Reverb",
             "damping": 0.5,
             "room_size": 0.44999998807907104
+        }
+    ],
+    "Prince": [
+        {
+            "name": "HighpassFilter",
+            "cutoff_frequency_hz": 75.0
+        },
+        {
+            "name": "Compressor",
+            "ratio": 2.0,
+            "threshold_db": -24.0
+        },
+        {
+            "name": "Chorus",
+            "depth": 0.18,
+            "rate_hz": 0.65
+        },
+        {
+            "name": "PeakFilter",
+            "cutoff_frequency_hz": 2500.0,
+            "gain_db": 1.5
+        },
+        {
+            "name": "Reverb",
+            "damping": 0.4,
+            "room_size": 0.8
         }
     ]
 }

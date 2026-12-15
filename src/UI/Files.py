@@ -90,7 +90,7 @@ class Files(CTkFrame):
 
         # loads new pedalboard
         for pedal in pedalboard:
-            self.pedalboard.add_pedal(pedal.pop("name"), **pedal)
+            self.pedalboard.add_pedal(pedal["name"], **{k: v for k, v in pedal.items() if k != "name"})
         self.place_forget()
 
     def save(self, name, show_popup=False):
